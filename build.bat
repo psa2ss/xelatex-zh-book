@@ -1,4 +1,4 @@
 xelatex sample.tex
-bibtex sample.bib
+bibtex sample
 xelatex sample.tex
 xelatex sample.tex
