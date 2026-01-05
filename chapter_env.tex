@@ -1,0 +1,94 @@
+\chapter{环境配置}\label{chapter_environment}
+\section{引言}\label{env:introduction}
+本章介绍适用于电力系统分析与计的软件环境配置。
+
+一个完整的计算环境主要包括：操作系统、开发环境和支持软件三个部分。
+以开源软件为基础的计算环境，本应选择Linux操作系统。但目前在学生们的计算机中占主流的还是Windows，
+因此主要介绍Windows平台下的软件环境配置。不过，我们选择的开发环境和工具都是可以跨平台的，在Linux下也可以运行。
+
+\section{开发环境}\label{env:development_environment}
+\subsection{Julia}\label{env:Julia}
+Julia 是一门面向科学计算的高性能动态编程语言，
+它的诞生源于开发团队希望创造一种能集众多语言之长，同时兼顾高性能与开发效率的工具。
+其项目始于2009年，由 Jeff Bezanson、Stefan Karpinski、Viral B. Shah 和 Alan Edelman 等人领导开发，
+并于2018年发布了具有里程碑意义的 1.0 版本。本文撰写时的最新版本为1.12.3。
+
+Julia 的核心特点非常突出。
+它凭借基于 LLVM 的即时（JIT）编译技术，实现了接近 C 和 Fortran 的运行速度，
+解决了动态语言长期存在的性能瓶颈。其独特的多重分派范式，使得函数可以根据所有参数的类型来选择最优实现，
+非常利于表达复杂的数学运算和算法。
+此外，它原生支持并行和分布式计算，并具备优秀的互操作性，能够直接调用 C、Python 或 R 的库，方便融入现有技术生态。
+
+正因为这些优势，Julia 的主要应用场景集中在科学计算和数据科学领域，
+例如数值模拟、线性代数、统计分析、微分方程求解以及机器学习等。
+其简洁的数学友好语法和高性能，使其成为研究人员和工程师进行大规模技术计算的理想选择。
+
+Julia是开源的数值计算和数据可视化软件，国内自主开发，用于替代Matlab的Syslab软件就采用了Julia。
+Julia的安装和配置请参考\href{https://julialang.org/}{Julia官网:https://julialang.org/}。
+
+\subsection{Python}\label{env:Python}
+Python 是一门设计哲学独特的编程语言，它不仅功能强大，而且拥有一个多元的“发行版”生态系统，以适应不同的开发需求。
+Anaconda 是一个为数据科学、机器学习和科学计算而生的 Python 发行版。
+它的核心价值在于极大地简化了工作环境的配置和管理，让你能专注于数据分析和模型开发，而非纠结于复杂的库依赖和环境冲突问题。
+因此，建议直接安装 Anaconda，并使用其提供的 Python 运行环境。
+
+Python 的安装和配置请参考\href{https://www.anaconda.com/}{Anaconda官网:https://www.anaconda.com/}。
+
+\subsection{Jupyter Notebook}\label{env:Jupyter_Notebook}
+Jupyter Notebook 是一个基于网页的交互式计算环境，它允许您创建和共享包含实时代码、公式、可视化图表以及叙述性文本的文档。
+它的核心价值在于将代码、运行结果和说明文档无缝地整合在一起，极大地便利了数据探索、原型开发、教学和科研工作 。
+
+Jupyter Notebook 的强大功能体现在以下几个关键方面：
+\begin{itemize}
+   
+    \item 交互式计算：代码被组织在独立的“单元格”中，您可以逐个或分组运行它们，并立即查看结果。这种“所见即所得”的模式非常适合进行数据清洗、算法调试和探索性分析 。
+    \item 多语言支持：尽管与Python关系紧密，但Jupyter的核心优势在于其语言无关性。它通过“内核”机制支持超过40种编程语言，包括 R、Julia、Scala​ 等，使其成为一个通用的计算平台 。
+    \item 丰富的可视化与文档集成：您可以直接在笔记本中生成图表、图像，甚至交互式可视化内容 。同时，利用Markdown单元格可以轻松编写带格式的文本、列表、链接，并支持使用LaTeX语法编写复杂的数学公式，形成清晰的数据分析报告 。
+    \item 便捷的分享与协作：笔记本文件（后缀为 .ipynb）可以轻松地通过邮件、GitHub等方式共享 。此外，还可以导出为HTML、PDF、Markdown等多种格式，便于在不同场景下展示您的工作成果 。
+
+\end{itemize}
+
+Python和Julia 是强大的计算引擎，而 Jupyter Notebook 是友好且功能丰富的汽车仪表盘和操控台。
+
+Jupyter Notebook 的安装和配置请参考\href{https://jupyter.org/}{Jupyter官网:https://jupyter.org/}。
+
+最推荐的方式是安装 Anaconda​ 发行版，它自动集成了 Python、Jupyter Notebook 以及常用的关键库（如 NumPy, Pandas 等），真正做到开箱即用。
+
+\subsection{VS Code}\label{env:VS_Code}
+Visual Studio Code（简称 VS Code）是一款由微软开发的免费、开源且跨平台的源代码编辑器。
+自2015年发布以来，它凭借卓越的性能、高度的可扩展性和丰富的功能生态，已成为全球开发者社区中最受欢迎的开发工具之一。
+
+VS Code的强大体现在其精心设计的核心功能上：
+\begin{itemize}
+    \item 智能编码体验：其IntelliSense功能提供基于变量类型、函数定义和导入模块的智能代码补全，而不仅仅是语法高亮。这能显著提升编码速度和准确性。
+    \item 集成调试与终端：内置强大的调试工具，支持设置断点、查看变量、单步执行等。集成终端允许你在编辑器内直接运行命令行指令，无需在多个窗口间切换。
+    \item 无缝版本控制：深度集成了 Git​ 版本控制系统。你可以直观地进行代码对比、提交、拉取、推送和分支管理等操作。
+    \item 强大的扩展生态：拥有一个极其活跃的扩展市场，你可以安装各种插件来增强编辑器功能，例如 GitLens（强化Git功能）、Prettier（代码格式化）、Live Server（前端开发实时预览）等.
+\end{itemize}
+
+熟练使用VS Code，可以大大提高开发效率。具体的安装和配置请参考\href{https://code.visualstudio.com/}{VS Code官网:https://code.visualstudio.com/}。
+
+\subsection{Git}\label{env:Git}
+Git 是一个开源的分布式版本控制软件，用于跟踪代码的修改，并允许多个开发者在相同的代码库中进行协作。
+Git 的核心价值在于其分布式特征，它可以在任意地方保存仓库，并允许用户在任意地方进行代码修改。
+此外，Git 的功能非常丰富，包括版本控制、分支管理、合并、回滚、撤销、重构、代码管理、代码检视、代码质量检查等。
+
+Git 的安装和配置请参考\href{https://git-scm.com/}{Git官网:https://git-scm.com/}。
+\section{支持软件}\label{env:support_software}
+本节介绍的支持软件都是托管在GitHub上的开源项目，用户可以行下载。
+\begin{itemize}
+    \item \href{https://github.com/e2nIEE/pandapower}{pandapower:https://github.com/e2nIEE/pandapower}
+    \item \href{https://github.com/CURENT/andes}{Andes:https://github.com/CURENT/andes}
+    \item \href{https://github.com/PyPSA/PyPSA}{PyPSA:https://github.com/PyPSA/PyPSA}
+    \item \href{https://github.com/SanPen/VeraGrid}{VeraGrid:https://github.com/SanPen/VeraGrid}
+    \item \href{https://github.com/NREL-Sienna}{NREL-Sienna:https://github.com/NREL-Sienna}
+\end{itemize}
+
+\subsection{Andes}\label{env:support:Andes}
+\subsection{Pandapower}\label{env:support:Pandapower}
+\subsection{PyPSA}\label{env:support:PyPSA}
+\subsection{VeraGrid}\label{env:support:VeraGrid}
+\subsection{NREL-Sienna}\label{env:support:NREL-Sienna}
+
+
+\section{配置示例}\label{env:config}
